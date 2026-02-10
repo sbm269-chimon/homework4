@@ -1,0 +1,156 @@
+/*get font colors-->*/
+.page{
+  min-height: 100vh;
+  display: grid;
+  grid-template-areas: 
+  "header header"
+  "sidebar content"
+  "footer footer";
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto 1fr auto;
+  gap:12px;
+  padding: 12px;
+}
+
+.header{
+  grid-area: header;
+  padding: 12px;
+  border: 1px #412B6B;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+  @media (min-width:319px) and (max-width: 768px){
+  .header {
+    border: 1px #6e5b91
+  }
+  }
+  
+.sidebar{
+grid-area: sidebar;
+display: flex;
+flex-direction: column;
+gap: 10px;
+padding: 12px;
+border: 1px solid #412B6B;
+position: relative;
+padding-bottom: 70px;
+}
+  @media (min-width:319px) and (max-width: 768px){
+    .sidebar{
+      border:1px solid #6e5b91
+    }
+  }
+.sidebar a{
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+.resume-btn
+{
+position: absolute;
+bottom: 12px;
+left: 12px;
+right: 12px;
+text-align: center;
+padding: 10px;
+border-radius: 999px;
+background: #211832;
+color: #ffff
+}
+.resume-btn:hover
+{
+  background-color:#5c0a4a;
+  transform: scale(1.05);
+}
+.content{
+  grid-area: content;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid #412B6B
+}
+  @media (min-width:319px) and (max-width: 768px){
+    .content{
+      border: 1px solid #6e5b91
+    }
+  }
+.footer{
+  grid-area: footer;
+  border: 1px solid #412B6B;
+  min-height: 80px;
+  position: relative;
+  padding: 12px;
+}
+  @media (min-width:319px) and (max-width: 768px){
+    .footer{
+      border: 1px solid #6e5b91
+    }
+  }
+.contact{
+      position: absolute;
+      left: 12px;
+      top: 12px;
+    }
+  #education table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+  }
+
+  #education th{
+    text-align: left;
+  }
+
+  .skills-wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .skill-card{
+    flex: 1 1 260px;
+    border: 1px solid #412B6B;
+    padding: 12px;
+    border-radius: 12px;
+  }
+    @media (min-width:319px) and (max-width: 768px){
+      .skill-card{
+        border: 1px solid #6e5b91
+      }
+    }
+.projects-grid {
+   display: grid;
+   grid-template-rows: 1fr; /* This would make the projects sit side-by-side */
+}
+/*get font sizes*/
+@media (max-width: 768px) {
+  .page {
+    /* Change the layout to one vertical column */
+    grid-template-areas: 
+      "header"
+      "sidebar"
+      "content"
+      "footer";
+    
+    /* Set to 1 column instead of 220px + 1fr */
+    grid-template-columns: 1fr; 
+  }
+}
+
+header, footer{
+  background-color: #6e5b91
+}
+
+
+  .float-img:hover{
+    transform: scale(1.05);
+    opacity: 0.50;
+  }
+
+
+/*design page layout*/
+  /*header*/
+  /*left navigation bar*/
+    /*use flexbox*/
+  /*main content in scrollable format*/
+  /*Footer*/
